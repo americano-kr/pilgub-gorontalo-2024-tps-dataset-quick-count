@@ -1,0 +1,15 @@
+﻿# Python cache & env
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv/
+venv/
+
+# Temporary Excel lock files
+~$*.xlsx
+
+# Arsip ZIP & file model TTS berukuran besar (bisa diunduh terpisah)
+*.zip
+*.onnx
+*.onnx.json
