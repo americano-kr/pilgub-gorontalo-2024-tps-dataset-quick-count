@@ -1,0 +1,1 @@
+https://uji-pilkada2024.kpu.go.id/pilgub/gorontalo/pohuwato
