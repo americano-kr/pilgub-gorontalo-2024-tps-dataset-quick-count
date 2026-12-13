@@ -1,0 +1,146 @@
+[
+ {
+  "no": 1,
+  "start": 0.5,
+  "maks_durasi": 16.5,
+  "teks": "Setiap kali pemilu selesai, publik selalu menunggu satu pertanyaan besar: siapa yang menang? Masalahnya, rekapitulasi resmi berjenjang dari ribuan TPS butuh waktu berhari-hari hingga berminggu-minggu."
+ },
+ {
+  "no": 2,
+  "start": 18.3,
+  "maks_durasi": 15.8,
+  "teks": "Di sinilah Quick Count, atau hitung cepat, hadir. Bukan untuk mendahului hasil resmi KPU, melainkan memberi gambaran hasil pemilu secara cepat dan ilmiah dalam hitungan jam."
+ },
+ {
+  "no": 3,
+  "start": 35.4,
+  "maks_durasi": 6.4,
+  "teks": "Quick Count bukan survei opini, dan bukan exit poll yang menanyai pemilih di luar bilik."
+ },
+ {
+  "no": 4,
+  "start": 42.2,
+  "maks_durasi": 11.0,
+  "teks": "Quick Count mengambil sampel TPS resmi yang sudah dihitung panitia, lalu menggunakan metode probability sampling untuk mengestimasi proporsi suara tingkat provinsi."
+ },
+ {
+  "no": 5,
+  "start": 53.7,
+  "maks_durasi": 15.5,
+  "teks": "Artinya, setiap TPS punya peluang terpilih yang jelas dan terukur, sehingga akurasi dan margin of error-nya bisa dihitung secara matematis."
+ },
+ {
+  "no": 6,
+  "start": 70.4,
+  "maks_durasi": 7.6,
+  "teks": "Dalam proyek ini, kami membangun simulasi Quick Count menggunakan data riil Pilgub Gorontalo dua ribu dua puluh empat."
+ },
+ {
+  "no": 7,
+  "start": 78.2,
+  "maks_durasi": 13.8,
+  "teks": "Setelah proses ekstraksi dan audit kualitas data, sampling frame final kami mencakup dua ribu dua belas TPS, di enam kabupaten dan kota, dan tujuh puluh tujuh kecamatan, dengan total enam ratus delapan puluh dua ribu empat puluh sembilan suara sah."
+ },
+ {
+  "no": 8,
+  "start": 92.4,
+  "maks_durasi": 16.8,
+  "teks": "Data resmi ini menjadi Ground Truth. Bukan untuk memilih sampel, melainkan sebagai tolok ukur untuk menguji seberapa akurat metode sampling kita."
+ },
+ {
+  "no": 9,
+  "start": 110.4,
+  "maks_durasi": 7.4,
+  "teks": "Pertanyaan utamanya: dari lima metode probability sampling, mana yang paling unggul?"
+ },
+ {
+  "no": 10,
+  "start": 118.2,
+  "maks_durasi": 11.6,
+  "teks": "Pertama, Simple Random Sampling. Mengambil n TPS secara acak langsung dari seluruh provinsi. Adil, tapi di lapangan lokasinya bisa sangat terpencar."
+ },
+ {
+  "no": 11,
+  "start": 130.3,
+  "maks_durasi": 12.2,
+  "teks": "Kedua, Stratified Random Sampling. Membagi populasi ke dalam enam kabupaten dan kota terlebih dahulu, agar tiap daerah terwakili secara proporsional."
+ },
+ {
+  "no": 12,
+  "start": 143.3,
+  "maks_durasi": 12.2,
+  "teks": "Ketiga, Systematic Sampling. Mengurutkan TPS secara geografis, memilih titik awal acak, lalu mengambil setiap interval ke-k, sehingga sebarannya otomatis merata."
+ },
+ {
+  "no": 13,
+  "start": 156.1,
+  "maks_durasi": 10.9,
+  "teks": "Keempat, Cluster Sampling. Memilih beberapa kecamatan saja, lalu menghitung seluruh TPS di dalamnya. Hemat logistik, tapi berisiko bias jika suara antar kecamatan berbeda jauh."
+ },
+ {
+  "no": 14,
+  "start": 167.3,
+  "maks_durasi": 7.4,
+  "teks": "Kelima, Multistage Sampling. Memilih kecamatan di tahap pertama, lalu mengambil sebagian TPS saja di tahap kedua."
+ },
+ {
+  "no": 15,
+  "start": 175.4,
+  "maks_durasi": 9.6,
+  "teks": "Agar perbandingannya adil, kelima metode diuji pada populasi yang sama, dengan empat ukuran sampel: seratus, dua ratus, tiga ratus, dan empat ratus TPS."
+ },
+ {
+  "no": 16,
+  "start": 185.2,
+  "maks_durasi": 12.0,
+  "teks": "Masing-masing diulang sebanyak lima ratus kali simulasi Monte Carlo, menggunakan estimator rasio berbobot dan koreksi populasi terbatas."
+ },
+ {
+  "no": 17,
+  "start": 198.2,
+  "maks_durasi": 16.1,
+  "teks": "Setiap metode lalu dinilai dari error rata-ratanya atau RMSE, Bias, cakupan Confidence Interval sembilan puluh lima persen, hingga ketepatan memprediksi pemenang."
+ },
+ {
+  "no": 18,
+  "start": 215.8,
+  "maks_durasi": 13.2,
+  "teks": "Hasil simulasinya sangat kontras. Pada grafik RMSE, Systematic, Stratified, dan SRS konsisten menghasilkan error di bawah satu persen, bahkan sejak sampel dua ratus TPS."
+ },
+ {
+  "no": 19,
+  "start": 229.8,
+  "maks_durasi": 12.5,
+  "teks": "Sebaliknya, Cluster Sampling memiliki error paling lebar, rata-rata dua koma empat dua persen, karena TPS dalam satu kecamatan cenderung memiliki pola pilihan yang mirip."
+ },
+ {
+  "no": 20,
+  "start": 243.2,
+  "maks_durasi": 11.4,
+  "teks": "Pada forest plot dan boxplot, terlihat jelas bahwa interval kepercayaan Systematic dan Stratified paling sempit dan presisi, mengelilingi nilai Ground Truth."
+ },
+ {
+  "no": 21,
+  "start": 255.4,
+  "maks_durasi": 2.4,
+  "teks": "Jadi, metode mana yang terbaik?"
+ },
+ {
+  "no": 22,
+  "start": 257.8,
+  "maks_durasi": 11.0,
+  "teks": "Secara akurasi murni, Systematic Sampling pada frame yang terurut geografis menempati peringkat pertama, dengan RMSE terendah nol koma empat sembilan persen, dan akurasi pemenang seratus persen."
+ },
+ {
+  "no": 23,
+  "start": 269.0,
+  "maks_durasi": 15.8,
+  "teks": "Namun, jika mempertimbangkan keterwakilan wilayah dan teori varians yang paling aman, Stratified Random Sampling, dengan RMSE nol koma tujuh satu persen dan coverage sembilan puluh enam koma enam persen, adalah pilihan paling seimbang dan mudah dipertanggungjawabkan di lapangan."
+ },
+ {
+  "no": 24,
+  "start": 285.5,
+  "maks_durasi": 14.0,
+  "teks": "Singkatnya, desain sampling menentukan kualitas Quick Count. Dengan memilih metode yang tepat, sampel kecil pun mampu memotret suara ratusan ribu pemilih secara akurat. Terima kasih!"
+ }
+]
